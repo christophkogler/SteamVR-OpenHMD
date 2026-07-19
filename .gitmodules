@@ -1,4 +1,4 @@
 [submodule "subprojects/openhmd"]
 	path = subprojects/openhmd
-	url = https://github.com/thaytan/OpenHMD.git
-	branch = rift-kalman-filter
+	url = https://github.com/christophkogler/OpenHMD.git
+	branch = cv1-multicam-fusion
